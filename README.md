@@ -12,7 +12,7 @@
 
 ```bash
 # 1. 저장소 복제 및 가상환경 생성
-git clone https://github.com/<사용자명>/bizinfo-agent-public.git
+git clone https://github.com/hj-techs/bizinfo-agent-public.git
 cd bizinfo-agent-public
 python -m venv .venv
 source .venv/bin/activate        # Windows (PowerShell): .\.venv\Scripts\Activate.ps1
@@ -28,6 +28,7 @@ pytest tests/ -v
 ```
 
 실행 완료 후 `tmp/briefing_YYYY-MM-DD.html` 파일을 브라우저로 열면 **상단 AI 선별 공고 브리핑**과 **하단 신규 등록 공고 전체 목록 표**를 바로 확인할 수 있습니다.
+메일에 첨부하는 선별된 공고 분석결과는 `tmp/notebook_briefing_YYYY-MM-DD.md` 파일에서 확인할 수 있습니다.
 
 ---
 
@@ -76,7 +77,6 @@ bizinfo-agent/
 │   └── test_phase3.py        # Phase 3 단위 테스트 (CLI 옵션, --demo 모드, 전체 오케스트레이션)
 ├── .env.example              # 환경변수 설정 템플릿
 ├── AGENTS.md                 # 개발·보안·테스트 절대 규칙서
-├── SPEC.md                   # 후속 Zone 2 독립 프로젝트 요구사항 명세서
 └── pytest.ini                # pytest pythonpath 설정
 ```
 
@@ -116,7 +116,7 @@ bizinfo-agent/
 ### 1) 시스템 요구사항 및 패키지 설치
 
 * **Python:** 3.11 이상 권장
-* **Git:** 2.42 이상 권장 (SHA-256 해시 포맷 저장소 호환)
+* **Git:** 2.30 이상 권장 (SHA-256 해시 포맷 저장소 호환)
 
 ```powershell
 # Windows (PowerShell)
@@ -148,8 +148,8 @@ pip install ruff
 | `GMAIL_USER` | 발송 전용 Gmail 계정 주소 | 필수 | 메인 업무 계정 보호를 위해 부계정 권장 |
 | `GMAIL_APP_PASSWORD` | Gmail 2단계 인증 **16자리 앱 비밀번호** | 필수 | 일반 계정 비밀번호 사용 불가 |
 | `RECIPIENT_EMAIL` | 브리핑 수신자 이메일 (복수 시 `,` 구분) | 필수 | - |
-| `LOOKBACK_DAYS` | 조회할 최근 일수 (기본값: `14`) | 선택 | CLI `--days` 옵션으로 재정의 가능 |
-| `BIZINFO_MAX_ROWS` | API 1회 최대 조회 건수 (기본값: `500`) | 선택 | CLI `--max-rows` 옵션으로 재정의 가능 |
+| `LOOKBACK_DAYS` | 조회할 최근 일수 (기본값: `30`) | 선택 | CLI `--days` 옵션으로 재정의 가능 |
+| `BIZINFO_MAX_ROWS` | API 1회 최대 조회 건수 (기본값: `100`) | 선택 | CLI `--max-rows` 옵션으로 재정의 가능 |
 
 ---
 
@@ -177,8 +177,8 @@ ruff check cloud_agent tests --select E,F,W,I,B,SIM
 ### 3) 실전 API 연동 드라이런 (실제 메일 발송 없이 `tmp/` 미리보기 생성)
 
 ```bash
-# 최근 14일, 최대 500건 기준 실전 API 조회 + AI 분석 + 로컬 미리보기
-python -m cloud_agent.main --dry-run --days 14 --max-rows 500
+# 최근 14일, 최대 100건 기준 실전 API 조회 + AI 분석 + 로컬 미리보기
+python -m cloud_agent.main --dry-run --days 14 --max-rows 100
 ```
 
 실행 후 `tmp/briefing_YYYY-MM-DD.html` 및 `tmp/notebook_briefing_YYYY-MM-DD.md` 파일이 생성됩니다.
@@ -186,7 +186,7 @@ python -m cloud_agent.main --dry-run --days 14 --max-rows 500
 ### 4) 실전 파이프라인 실행 (수집 → 분석 → 실제 메일 발송)
 
 ```bash
-python -m cloud_agent.main --days 14 --max-rows 500
+python -m cloud_agent.main
 ```
 
 ### 5) GitHub Actions 자동 및 수동 실행
