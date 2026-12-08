@@ -1,0 +1,21 @@
+# 1차 코드 필터링 및 첨부파일 파싱 설정 (Zone 1)
+regions:
+  include:
+    - 전국
+    - 서울
+    - 경기
+    - 인천
+
+keywords:
+  exclude:
+    - 소상공인
+    - 전통시장
+    - 농업
+    - 축산
+    - 어업
+    - 임업
+    - 예비창업
+
+min_days_remaining: 3
+max_text_chars: 15000
+max_reflection_loops: 2

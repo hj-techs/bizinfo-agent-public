@@ -1,0 +1,143 @@
+{
+  "response": {
+    "header": {
+      "resultCode": "00",
+      "resultMsg": "NORMAL_CODE"
+    },
+    "body": {
+      "numOfRows": 6,
+      "pageNo": 1,
+      "totalCount": 6,
+      "items": {
+        "item": [
+          {
+            "itemId": "1073062",
+            "title": "2027년 신성장 분야 혁신기업 육성 참여기업 모집공고",
+            "dataContents": "2027년 신성장 분야 혁신기업 육성 참여기업 모집 공고를 붙임과 같이 게시합니다.",
+            "applicationStartDate": "2026-12-07",
+            "applicationEndDate": "2026-12-30",
+            "writerName": "김태우",
+            "writerPosition": "중소기업정책과",
+            "writerPhone": "044-204-7470",
+            "writerEmail": "teau1661@korea.kr",
+            "viewUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073062",
+            "fileNames": [
+              "2027년_신성장_분야_혁신기업_육성_참여기업_모집공고.hwpx",
+              "2027년_신성장_분야_혁신기업_육성_참여기업_모집공고.pdf",
+              "[붙임]_2027년_신성장_분야_혁신기업_육성_참여기업_모집공고_관련.zip"
+            ],
+            "fileUrls": [
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073062&cbIdx=310&streFileNm=5fee0d8a-130f-47f2-8028-51e664936c83.hwpx",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073062&cbIdx=310&streFileNm=9bb28cf5-0b63-4a08-ad6f-4c9060376063.pdf",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073062&cbIdx=310&streFileNm=c3b11841-3046-492a-8114-3bdad28e9fc9.zip"
+            ]
+          },
+          {
+            "itemId": "1072991",
+            "title": "2027년 창업중심대학 신규 주관기관 모집공고",
+            "dataContents": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 모집하오니 보다 자세한 사항은 붙임의 공고문을 확인해주시기 바랍니다. 신청기간: 2026년 12월 2일(수) ~ 23일(수) 16:00까지",
+            "applicationStartDate": "",
+            "applicationEndDate": "",
+            "writerName": "김명경",
+            "writerPosition": "청년정책과",
+            "writerPhone": "044-204-7955",
+            "writerEmail": "z111@korea.kr",
+            "viewUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072991",
+            "fileNames": [
+              "2027년_창업중심대학_신규_주관기관_모집공고.hwpx",
+              "2027년_창업중심대학_신규_주관기관_모집공고.pdf"
+            ],
+            "fileUrls": [
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072991&cbIdx=310&streFileNm=15a56ead-f25a-4590-b8eb-830db125f454.hwpx",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072991&cbIdx=310&streFileNm=6134e3e5-1fa2-46d8-bade-53e752751a41.pdf"
+            ]
+          },
+          {
+            "itemId": "1072735",
+            "title": "2026년도 중소기업 정책자금 융자계획 변경공고",
+            "dataContents": "중소기업진흥에 관한 법률 제66조 및 제67조에 따른 \"2026년도 중소기업 정책자금 융자계획\"을 다음과 같이 변경공고합니다. 홈플러스 피해 중소기업 대상 긴급경영안정자금(일시적경영애로) 금리 변경(연 2.5% 고정금리 적용)",
+            "applicationStartDate": "2026-11-25",
+            "applicationEndDate": "",
+            "writerName": "김한우리",
+            "writerPosition": "기업금융과",
+            "writerPhone": "044-204-7526",
+            "writerEmail": "woori44@korea.kr",
+            "viewUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072735",
+            "fileNames": [
+              "2026년도_중소기업_정책자금_융자계획_변경공고(제2026-639호).hwpx",
+              "2026년도_중소기업_정책자금_융자계획_변경공고(제2026-639호).pdf",
+              "2026년도_중소기업_정책자금_융자계획_공고_참고자료.hwpx"
+            ],
+            "fileUrls": [
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072735&cbIdx=310&streFileNm=1f507f38-7555-4e88-9df1-66060ea93b37.hwpx",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072735&cbIdx=310&streFileNm=488795fd-0513-4ff6-a920-ef23e294f98d.pdf",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072735&cbIdx=310&streFileNm=f0e6fce6-5c24-4032-b40b-981ca1477ec1.hwpx"
+            ]
+          },
+          {
+            "itemId": "1072683",
+            "title": "2026년 중소벤처기업부 소상공인 정책자금 융자사업 공고(변경)",
+            "dataContents": "\"2026년도 소상공인 정책자금 융자계획\"을 다음과 같이 변경 공고합니다. 홈플러스 피해 소상공인 대상 일시적 경영애로자금 우대 확대(고정금리 2.5%)",
+            "applicationStartDate": "",
+            "applicationEndDate": "",
+            "writerName": "김도경",
+            "writerPosition": "소상공인경영안정정책과",
+            "writerPhone": "044-204-7863",
+            "writerEmail": "jbram2@korea.kr",
+            "viewUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072683",
+            "fileNames": [
+              "★2026년_소상공인_정책자금_융자사업_공고변경.pdf",
+              "★2026년_소상공인_정책자금_융자사업_공고변경.hwpx"
+            ],
+            "fileUrls": [
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072683&cbIdx=310&streFileNm=8370ee0f-1e3f-48de-ad98-3bb1c57bcfc5.pdf",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072683&cbIdx=310&streFileNm=9a40a6b0-9541-4ce0-8101-5d703c3ed152.hwpx"
+            ]
+          },
+          {
+            "itemId": "1072666",
+            "title": "2027년 스마트공장 구축지원사업 모집공고",
+            "dataContents": "2027년도 스마트공장 구축지원사업 모집공고를 붙임과 같이 게시합니다.",
+            "applicationStartDate": "",
+            "applicationEndDate": "",
+            "writerName": "정원석",
+            "writerPosition": "제조혁신과",
+            "writerPhone": "044-204-7253",
+            "writerEmail": "skywon21@korea.go.kr",
+            "viewUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072666",
+            "fileNames": [
+              "(공고_제2026-637호)_2027년_스마트공장_구축지원사업_모집공고.hwpx",
+              "(공고_제2026-637호)_2027년_스마트공장_구축지원사업_모집공고.pdf",
+              "[별첨자료]_2027년_스마트공장_구축지원_사업관련.zip"
+            ],
+            "fileUrls": [
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072666&cbIdx=310&streFileNm=2720e07d-4dc9-44c4-9f31-fd6b4777fd5c.hwpx",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072666&cbIdx=310&streFileNm=4cea8a26-4c34-4aa6-a57f-e9e628eec1a3.pdf",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072666&cbIdx=310&streFileNm=3332342b-fb67-44a5-a7a8-327a78c837d6.zip"
+            ]
+          },
+          {
+            "itemId": "1072438",
+            "title": "2027년 서울 창신 의류제조 공동인프라 운영기관 모집공고",
+            "dataContents": "2027년 서울 창신 의류제조 공동인프라 운영기관을 붙임과 같이 공고합니다.",
+            "applicationStartDate": "2026-11-12",
+            "applicationEndDate": "2026-11-27",
+            "writerName": "김예지",
+            "writerPosition": "소공인성장촉진단",
+            "writerPhone": "044-204-7286",
+            "writerEmail": "yejikim104@korea.kr",
+            "viewUrl": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072438",
+            "fileNames": [
+              "2027년_서울_창신_의류제조_공동인프라_운영기관_모집공고.hwpx",
+              "2027년_서울_창신_의류제조_공동인프라_운영기관_모집공고.pdf"
+            ],
+            "fileUrls": [
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072438&cbIdx=310&streFileNm=08a7c0d1-454e-444d-a89a-73dc306a54fa.hwpx",
+              "https://www.mss.go.kr/common/board/Download.do?bcIdx=1072438&cbIdx=310&streFileNm=71e537f4-cf6b-4c72-b022-01e2d3beed25.pdf"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

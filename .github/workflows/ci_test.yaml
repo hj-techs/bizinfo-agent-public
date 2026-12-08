@@ -1,0 +1,52 @@
+name: CI - Auto QA & Security Check
+
+on:
+  pull_request:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  qa-check:
+    runs-on: ubuntu-latest
+    env:
+          GIT_DEFAULT_HASH: sha256
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Security Check - Block Sensitive Files
+        run: |
+          echo "Checking for tracked sensitive files..."
+          FORBIDDEN=$(git ls-files | grep -E '\.env$|mapping_key\.json$|\.xlsx$|\.xls$' || true)
+          if [ -n "$FORBIDDEN" ]; then
+            echo "ERROR: 민감 파일이 Git에 포함되어 있습니다:"
+            echo "$FORBIDDEN"
+            exit 1
+          fi
+          echo "Security check passed."
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install pytest ruff
+          if [ -f cloud_agent/requirements.txt ]; then
+            pip install -r cloud_agent/requirements.txt
+          fi
+
+      - name: Lint Check (Ruff)
+        run: |
+          ruff check . --select E9,F63,F7,F82
+
+      - name: Run Unit Tests (Mocked, 0 Cost)
+        run: |
+          if [ -d tests ]; then
+            pytest tests/ -v
+          else
+            echo "No tests/ directory yet. Skipping pytest."
+          fi
